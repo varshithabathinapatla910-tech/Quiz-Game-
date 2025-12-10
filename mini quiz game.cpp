@@ -108,16 +108,16 @@ int main() {
         "Mumbai", "Delhi", "Kolkata", "Chennai", 2
     ));
     quiz.addQuestion(Question(
-        "Which language is used to write system software?",
+        "Where is the Taj Mahal located?",
         "Python", "Java", "C", "HTML", 3
     ));
     quiz.addQuestion(Question(
-        "Who is the father of C++?",
-        "James Gosling", "Guido van Rossum", "Bjarne Stroustrup", "Dennis Ritchie", 3
+        "Who is the father of Nation?",
+        "James Gosling", "Guido van Rossum", "Bjarne Stroustrup", "Mahathma Gandhi", 4
     ));
     quiz.addQuestion(Question(
-        "Which data structure uses FIFO?",
-        "Stack", "Queue", "Tree", "Graph", 2
+        "Which data structure uses LIFO?",
+        "Stack", "Queue", "Tree", "Graph", 1
     ));
 
     string name;
@@ -138,3 +138,4 @@ int main() {
     cout << "\nThank you for playing!" << endl;
     return 0;
 }
+
